@@ -1,0 +1,140 @@
+﻿rule_id,family,priority,match_type,pattern,replacement,semantic_key,label_by_action,first_in_list_order_per_semantic_key,deployed_under_explicit_command,BERT_train_matched_rows,BERT_train_substitution_opportunities,BERT_train_text_changed,BERT_val_matched_rows,BERT_val_substitution_opportunities,BERT_val_text_changed,BERT_test_matched_rows,BERT_test_substitution_opportunities,BERT_test_text_changed,Formal603_matched_rows,Formal603_substitution_opportunities,Formal603_text_changed,Stress500_matched_rows,Stress500_substitution_opportunities,Stress500_text_changed,matched_in_any_dataset
+OBJ_LEFT_FRONT_001,object,1,literal_contains,驾驶员这边的前门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,14,14,14,2,2,2,10,10,10,5,5,5,0,0,0,True
+OBJ_LEFT_FRONT_002,object,2,literal_contains,司机这边的前门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,14,14,14,2,2,2,10,10,10,3,3,3,0,0,0,True
+OBJ_LEFT_FRONT_003,object,3,literal_contains,主驾驶前门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,14,14,14,2,2,2,10,10,10,0,0,0,0,0,0,True
+OBJ_LEFT_FRONT_004,object,4,literal_contains,主驾驶车门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,14,14,14,2,2,2,10,10,10,4,4,4,0,0,0,True
+OBJ_LEFT_FRONT_005,object,5,literal_contains,前排左侧门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,14,14,14,2,2,2,10,10,10,2,2,2,0,0,0,True
+OBJ_LEFT_FRONT_006,object,6,literal_contains,左前侧车门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,14,14,14,2,2,2,10,10,10,2,2,2,0,0,0,True
+OBJ_LEFT_FRONT_007,object,7,literal_contains,左前特车门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+OBJ_LEFT_FRONT_008,object,8,literal_contains,驾驶位前门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,14,14,14,2,2,2,10,10,10,2,2,2,0,0,0,True
+OBJ_LEFT_FRONT_009,object,9,literal_contains,主驾前门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,14,14,14,2,2,2,10,10,10,1,1,1,0,0,0,True
+OBJ_LEFT_FRONT_010,object,10,literal_contains,主驾车门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_LEFT_FRONT_011,object,11,literal_contains,左前侧门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_LEFT_FRONT_012,object,12,literal_contains,做前门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,16,15,15,4,3,3,4,3,3,0,0,0,4,4,4,True
+OBJ_LEFT_FRONT_013,object,13,literal_contains,坐前门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,0,0,0,0,0,0,0,0,0,2,1,1,0,0,0,True
+OBJ_LEFT_FRONT_014,object,14,literal_contains,左前门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,435,418,0,94,93,0,129,124,0,64,63,0,60,49,0,True
+OBJ_LEFT_FRONT_015,object,15,literal_contains,左钱门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,19,19,19,3,3,3,12,11,11,0,0,0,8,8,8,True
+OBJ_LEFT_FRONT_016,object,16,literal_contains,座前门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,16,15,15,7,7,7,10,9,9,4,4,4,4,4,4,True
+OBJ_LEFT_FRONT_017,object,17,literal_contains,所前门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_LEFT_FRONT_018,object,18,literal_contains,昨前门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,24,23,23,3,3,3,8,8,8,0,0,0,6,6,6,True
+OBJ_LEFT_FRONT_019,object,19,literal_contains,昨天门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+OBJ_LEFT_FRONT_020,object,20,literal_contains,躲前门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,0,0,0,0,0,0,0,0,0,6,6,6,0,0,0,True
+OBJ_LEFT_FRONT_021,object,21,literal_contains,锁前门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,0,0,0,0,0,0,0,0,0,2,2,2,0,0,0,True
+OBJ_LEFT_FRONT_022,object,22,literal_contains,锁钱门,左前门,LF,"{""open"": 0, ""close"": 1}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_LEFT_REAR_001,object,23,literal_contains,后排左边的车门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_LEFT_REAR_002,object,24,literal_contains,后座左边的门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,14,14,14,2,2,2,10,10,10,2,2,2,0,0,0,True
+OBJ_LEFT_REAR_003,object,25,literal_contains,后排左侧车门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+OBJ_LEFT_REAR_004,object,26,literal_contains,后排左边车门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+OBJ_LEFT_REAR_005,object,27,literal_contains,后排左侧门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,14,14,14,2,2,2,10,10,10,6,6,6,0,0,0,True
+OBJ_LEFT_REAR_006,object,28,literal_contains,左后侧侧门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+OBJ_LEFT_REAR_007,object,29,literal_contains,左后侧车门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,14,14,14,2,2,2,10,10,10,2,2,2,0,0,0,True
+OBJ_LEFT_REAR_008,object,30,literal_contains,左后排车门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,14,14,14,2,2,2,10,10,10,1,1,1,0,0,0,True
+OBJ_LEFT_REAR_009,object,31,literal_contains,左侧后门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,0,0,0,0,0,0,0,0,0,2,2,2,0,0,0,True
+OBJ_LEFT_REAR_010,object,32,literal_contains,左后侧门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+OBJ_LEFT_REAR_011,object,33,literal_contains,左后拍门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+OBJ_LEFT_REAR_012,object,34,literal_contains,左后排门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,14,14,14,2,2,2,10,10,10,3,3,3,0,0,0,True
+OBJ_LEFT_REAR_013,object,35,literal_contains,锁后门儿,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_LEFT_REAR_014,object,36,literal_contains,做后门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,19,19,19,6,6,6,7,6,6,0,0,0,4,4,4,True
+OBJ_LEFT_REAR_015,object,37,literal_contains,坐后门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,0,0,0,0,0,0,0,0,0,2,1,1,0,0,0,True
+OBJ_LEFT_REAR_016,object,38,literal_contains,左后门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,401,384,0,122,121,0,130,125,0,64,63,0,58,49,0,True
+OBJ_LEFT_REAR_017,object,39,literal_contains,座后门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,22,21,21,3,3,3,11,11,11,0,0,0,4,4,4,True
+OBJ_LEFT_REAR_018,object,40,literal_contains,所后门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,True
+OBJ_LEFT_REAR_019,object,41,literal_contains,昨后门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,18,18,18,4,4,4,9,8,8,0,0,0,6,6,6,True
+OBJ_LEFT_REAR_020,object,42,literal_contains,走后门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,0,0,0,0,0,0,0,0,0,6,6,6,0,0,0,True
+OBJ_LEFT_REAR_021,object,43,literal_contains,锁后门,左后门,LR,"{""open"": 4, ""close"": 5}",True,True,0,0,0,0,0,0,0,0,0,2,2,2,0,0,0,True
+OBJ_RIGHT_FRONT_001,object,44,literal_contains,副驾这边的前门,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,14,14,14,2,2,2,10,10,10,2,2,2,0,0,0,True
+OBJ_RIGHT_FRONT_002,object,45,literal_contains,右边前排车门,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,14,14,14,2,2,2,10,10,10,4,4,4,0,0,0,True
+OBJ_RIGHT_FRONT_003,object,46,literal_contains,右边前盘车门,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+OBJ_RIGHT_FRONT_004,object,47,literal_contains,前排右侧门,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,14,14,14,2,2,2,10,10,10,2,2,2,0,0,0,True
+OBJ_RIGHT_FRONT_005,object,48,literal_contains,副驾驶前门,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,14,14,14,2,2,2,10,10,10,3,3,3,0,0,0,True
+OBJ_RIGHT_FRONT_006,object,49,literal_contains,副驾驶车门,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,14,14,14,2,2,2,10,10,10,2,2,2,0,0,0,True
+OBJ_RIGHT_FRONT_007,object,50,literal_contains,右前侧车门,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,14,14,14,2,2,2,10,10,10,2,2,2,0,0,0,True
+OBJ_RIGHT_FRONT_008,object,51,literal_contains,优前门儿,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_RIGHT_FRONT_009,object,52,literal_contains,副驾前门,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,14,14,14,2,2,2,10,10,10,4,4,4,0,0,0,True
+OBJ_RIGHT_FRONT_010,object,53,literal_contains,又前门儿,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_RIGHT_FRONT_011,object,54,literal_contains,有前门儿,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+OBJ_RIGHT_FRONT_012,object,55,literal_contains,优前门,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_RIGHT_FRONT_013,object,56,literal_contains,又前门,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,11,9,9,6,6,6,10,10,10,6,6,6,4,4,4,True
+OBJ_RIGHT_FRONT_014,object,57,literal_contains,右前门,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,437,424,0,96,91,0,130,125,0,60,59,0,59,50,0,True
+OBJ_RIGHT_FRONT_015,object,58,literal_contains,右钱门,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,13,12,12,5,5,5,6,6,6,0,0,0,8,8,8,True
+OBJ_RIGHT_FRONT_016,object,59,literal_contains,有前门,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,16,16,16,6,6,6,10,10,10,1,1,1,6,6,6,True
+OBJ_RIGHT_FRONT_017,object,60,literal_contains,有钱门,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,0,0,0,0,0,0,0,0,0,2,2,2,0,0,0,True
+OBJ_RIGHT_FRONT_018,object,61,literal_contains,油前门,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,0,0,0,0,0,0,0,0,0,1,1,1,4,4,4,True
+OBJ_RIGHT_FRONT_019,object,62,literal_contains,油钱门,右前门,RF,"{""open"": 2, ""close"": 3}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_RIGHT_REAR_001,object,63,literal_contains,后排右边的车门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+OBJ_RIGHT_REAR_002,object,64,literal_contains,右侧后门车门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_RIGHT_REAR_003,object,65,literal_contains,右后侧门车门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+OBJ_RIGHT_REAR_004,object,66,literal_contains,后座右边的门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,14,14,14,2,2,2,10,10,10,3,3,3,0,0,0,True
+OBJ_RIGHT_REAR_005,object,67,literal_contains,后排右侧车门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_RIGHT_REAR_006,object,68,literal_contains,后排右边车门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_RIGHT_REAR_007,object,69,literal_contains,右后侧车门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,14,14,14,2,2,2,10,10,10,2,2,2,0,0,0,True
+OBJ_RIGHT_REAR_008,object,70,literal_contains,右后排车门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,14,14,14,2,2,2,10,10,10,2,2,2,0,0,0,True
+OBJ_RIGHT_REAR_009,object,71,literal_contains,后排右侧门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,14,14,14,2,2,2,10,10,10,0,0,0,0,0,0,True
+OBJ_RIGHT_REAR_010,object,72,literal_contains,优后门儿,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_RIGHT_REAR_011,object,73,literal_contains,又后门儿,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+OBJ_RIGHT_REAR_012,object,74,literal_contains,右侧后门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,0,0,0,0,0,0,0,0,0,2,2,2,0,0,0,True
+OBJ_RIGHT_REAR_013,object,75,literal_contains,右后侧门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_RIGHT_REAR_014,object,76,literal_contains,右后排门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,14,14,14,2,2,2,10,10,10,2,2,2,0,0,0,True
+OBJ_RIGHT_REAR_015,object,77,literal_contains,油后门儿,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+OBJ_RIGHT_REAR_016,object,78,literal_contains,优后门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_RIGHT_REAR_017,object,79,literal_contains,佑后门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+OBJ_RIGHT_REAR_018,object,80,literal_contains,又后门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,21,20,20,3,3,3,7,6,6,2,2,2,4,4,4,True
+OBJ_RIGHT_REAR_019,object,81,literal_contains,右厚门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,20,20,20,2,2,2,10,9,9,0,0,0,8,8,8,True
+OBJ_RIGHT_REAR_020,object,82,literal_contains,右后门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,421,410,0,109,103,0,129,123,0,56,55,0,59,49,0,True
+OBJ_RIGHT_REAR_021,object,83,literal_contains,有厚门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_RIGHT_REAR_022,object,84,literal_contains,有后门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,12,11,11,5,4,4,15,14,14,1,1,1,6,6,6,True
+OBJ_RIGHT_REAR_023,object,85,literal_contains,油后门,右后门,RR,"{""open"": 6, ""close"": 7}",True,True,0,0,0,0,0,0,0,0,0,2,2,2,4,4,4,True
+OBJ_TRUNK_001,object,86,literal_contains,车辆后面的厢门,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_TRUNK_002,object,87,literal_contains,车辆后面的箱门,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_TRUNK_003,object,88,literal_contains,车后面的厢门,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_TRUNK_004,object,89,literal_contains,车后面的尾门,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+OBJ_TRUNK_005,object,90,literal_contains,车后面的箱门,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,14,14,14,2,2,2,10,10,10,2,2,2,0,0,0,True
+OBJ_TRUNK_006,object,91,literal_contains,车尾后备箱,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,14,14,14,2,2,2,10,10,10,2,2,2,0,0,0,True
+OBJ_TRUNK_007,object,92,literal_contains,车辆后备箱,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,4,4,4,5,5,5,3,3,3,2,2,2,0,0,0,True
+OBJ_TRUNK_008,object,93,literal_contains,后备箱盖,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,14,14,14,2,2,2,10,10,10,4,4,4,10,10,10,True
+OBJ_TRUNK_009,object,94,literal_contains,车尾尾门,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_TRUNK_010,object,95,literal_contains,会备箱,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+OBJ_TRUNK_011,object,96,literal_contains,侯备箱,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_TRUNK_012,object,97,literal_contains,候备箱,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+OBJ_TRUNK_013,object,98,literal_contains,后北箱,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_TRUNK_014,object,99,literal_contains,后备厢,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,14,14,14,2,2,2,10,10,10,0,0,0,10,10,10,True
+OBJ_TRUNK_015,object,100,literal_contains,后备相,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_TRUNK_016,object,101,literal_contains,后备箱,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,425,409,0,91,89,0,127,122,0,74,74,0,37,30,0,True
+OBJ_TRUNK_017,object,102,literal_contains,后背厢,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,25,22,22,4,4,4,6,5,5,0,0,0,2,2,2,True
+OBJ_TRUNK_018,object,103,literal_contains,后背相,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,0,0,0,0,0,0,0,0,0,2,2,2,0,0,0,True
+OBJ_TRUNK_019,object,104,literal_contains,后背箱,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,21,21,21,3,3,3,11,10,10,0,0,0,0,0,0,True
+OBJ_TRUNK_020,object,105,literal_contains,后背香,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_TRUNK_021,object,106,literal_contains,后被箱,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,15,15,15,4,4,4,7,7,7,0,0,0,0,0,0,True
+OBJ_TRUNK_022,object,107,literal_contains,护备箱,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_TRUNK_023,object,108,literal_contains,行李箱,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,14,14,14,2,2,2,10,10,10,1,1,1,10,10,10,True
+OBJ_TRUNK_024,object,109,literal_contains,厢门,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_TRUNK_025,object,110,literal_contains,尾箱,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,14,14,14,2,2,2,10,10,10,1,1,1,10,10,10,True
+OBJ_TRUNK_026,object,111,literal_contains,尾门,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+OBJ_TRUNK_027,object,112,literal_contains,箱门,后备箱,TRUNK,"{""open"": 8, ""close"": 9}",True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+ACT_CLOSE_001,action,1,literal_contains,关一下,关闭,close,{},True,True,222,200,200,37,32,32,103,86,86,33,23,23,13,10,10,True
+ACT_CLOSE_002,action,2,literal_contains,关一响,关闭,close,{},True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+ACT_CLOSE_003,action,3,literal_contains,观一下,关闭,close,{},True,True,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,True
+ACT_CLOSE_004,action,4,literal_contains,关上,关闭,close,{},True,True,203,136,136,56,48,48,118,95,95,43,29,29,17,11,11,True
+ACT_CLOSE_005,action,5,literal_contains,关好,关闭,close,{},True,True,89,87,87,24,24,24,35,34,34,0,0,0,11,11,11,True
+ACT_CLOSE_006,action,6,literal_contains,关比,关闭,close,{},True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+ACT_CLOSE_007,action,7,literal_contains,关毕,关闭,close,{},True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+ACT_CLOSE_008,action,8,literal_contains,关闭,关闭,close,{},True,True,610,541,0,128,112,0,202,189,0,108,103,0,167,125,0,True
+ACT_CLOSE_009,action,9,literal_contains,合上,关闭,close,{},True,True,102,99,99,27,23,23,27,25,25,27,26,26,6,5,5,True
+ACT_CLOSE_010,action,10,literal_contains,和上,关闭,close,{},True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+ACT_CLOSE_011,action,11,literal_contains,喝上,关闭,close,{},True,True,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,True
+ACT_CLOSE_012,action,12,literal_contains,官上,关闭,close,{},True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+ACT_CLOSE_013,action,13,literal_contains,管上,关闭,close,{},True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+ACT_CLOSE_014,action,14,literal_contains,管闭,关闭,close,{},True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+ACT_CLOSE_015,action,15,literal_contains,观上,关闭,close,{},True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+ACT_CLOSE_016,action,16,literal_contains,关,关闭,close,{},True,True,297,286,286,59,56,56,91,85,85,36,29,29,27,14,14,True
+ACT_CLOSE_017,action,17,literal_contains,观,关闭,close,{},True,True,0,0,0,0,0,0,0,0,0,3,2,2,0,0,0,True
+ACT_OPEN_001,action,18,literal_contains,开一下,打开,open,{},True,True,362,326,326,68,59,59,148,129,129,56,39,39,35,28,28,True
+ACT_OPEN_002,action,19,literal_contains,揩一下,打开,open,{},True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+ACT_OPEN_003,action,20,literal_contains,凯启,打开,open,{},True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+ACT_OPEN_004,action,21,literal_contains,大开,打开,open,{},True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+ACT_OPEN_005,action,22,literal_contains,开启,打开,open,{},True,True,213,203,203,49,47,47,60,56,56,2,2,2,17,12,12,True
+ACT_OPEN_006,action,23,literal_contains,开开,打开,open,{},True,True,90,89,89,15,15,15,29,27,27,17,16,16,5,5,5,True
+ACT_OPEN_007,action,24,literal_contains,弹开,打开,open,{},True,True,81,78,78,18,17,17,24,23,23,7,7,7,0,0,0,True
+ACT_OPEN_008,action,25,literal_contains,打卡,打开,open,{},True,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False
+ACT_OPEN_009,action,26,literal_contains,打开,打开,open,{},True,True,543,454,0,138,124,0,280,228,0,158,135,0,157,115,0,True
+ACT_OPEN_010,action,27,literal_contains,开,打开,open,{},True,True,317,260,260,81,73,73,102,88,88,41,33,33,27,13,13,True

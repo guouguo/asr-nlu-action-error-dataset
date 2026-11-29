@@ -1,0 +1,1998 @@
+{
+  "version": "normalization_text_only_v1",
+  "ordering": "priority asc, then literal pattern lexical order",
+  "object_rules": [
+    {
+      "rule_id": "OBJ_LEFT_FRONT_001",
+      "priority": 1,
+      "match_type": "literal_contains",
+      "pattern": "驾驶员这边的前门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_002",
+      "priority": 2,
+      "match_type": "literal_contains",
+      "pattern": "司机这边的前门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_003",
+      "priority": 3,
+      "match_type": "literal_contains",
+      "pattern": "主驾驶前门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_004",
+      "priority": 4,
+      "match_type": "literal_contains",
+      "pattern": "主驾驶车门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_005",
+      "priority": 5,
+      "match_type": "literal_contains",
+      "pattern": "前排左侧门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_006",
+      "priority": 6,
+      "match_type": "literal_contains",
+      "pattern": "左前侧车门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_007",
+      "priority": 7,
+      "match_type": "literal_contains",
+      "pattern": "左前特车门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_008",
+      "priority": 8,
+      "match_type": "literal_contains",
+      "pattern": "驾驶位前门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_009",
+      "priority": 9,
+      "match_type": "literal_contains",
+      "pattern": "主驾前门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_010",
+      "priority": 10,
+      "match_type": "literal_contains",
+      "pattern": "主驾车门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_011",
+      "priority": 11,
+      "match_type": "literal_contains",
+      "pattern": "左前侧门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_012",
+      "priority": 12,
+      "match_type": "literal_contains",
+      "pattern": "做前门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_013",
+      "priority": 13,
+      "match_type": "literal_contains",
+      "pattern": "坐前门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_014",
+      "priority": 14,
+      "match_type": "literal_contains",
+      "pattern": "左前门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_015",
+      "priority": 15,
+      "match_type": "literal_contains",
+      "pattern": "左钱门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_016",
+      "priority": 16,
+      "match_type": "literal_contains",
+      "pattern": "座前门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_017",
+      "priority": 17,
+      "match_type": "literal_contains",
+      "pattern": "所前门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_018",
+      "priority": 18,
+      "match_type": "literal_contains",
+      "pattern": "昨前门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_019",
+      "priority": 19,
+      "match_type": "literal_contains",
+      "pattern": "昨天门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_020",
+      "priority": 20,
+      "match_type": "literal_contains",
+      "pattern": "躲前门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_021",
+      "priority": 21,
+      "match_type": "literal_contains",
+      "pattern": "锁前门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_FRONT_022",
+      "priority": 22,
+      "match_type": "literal_contains",
+      "pattern": "锁钱门",
+      "replacement": "左前门",
+      "action": "",
+      "object": "LF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 0,
+        "close": 1
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_001",
+      "priority": 23,
+      "match_type": "literal_contains",
+      "pattern": "后排左边的车门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_002",
+      "priority": 24,
+      "match_type": "literal_contains",
+      "pattern": "后座左边的门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_003",
+      "priority": 25,
+      "match_type": "literal_contains",
+      "pattern": "后排左侧车门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_004",
+      "priority": 26,
+      "match_type": "literal_contains",
+      "pattern": "后排左边车门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_005",
+      "priority": 27,
+      "match_type": "literal_contains",
+      "pattern": "后排左侧门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_006",
+      "priority": 28,
+      "match_type": "literal_contains",
+      "pattern": "左后侧侧门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_007",
+      "priority": 29,
+      "match_type": "literal_contains",
+      "pattern": "左后侧车门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_008",
+      "priority": 30,
+      "match_type": "literal_contains",
+      "pattern": "左后排车门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_009",
+      "priority": 31,
+      "match_type": "literal_contains",
+      "pattern": "左侧后门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_010",
+      "priority": 32,
+      "match_type": "literal_contains",
+      "pattern": "左后侧门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_011",
+      "priority": 33,
+      "match_type": "literal_contains",
+      "pattern": "左后拍门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_012",
+      "priority": 34,
+      "match_type": "literal_contains",
+      "pattern": "左后排门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_013",
+      "priority": 35,
+      "match_type": "literal_contains",
+      "pattern": "锁后门儿",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_014",
+      "priority": 36,
+      "match_type": "literal_contains",
+      "pattern": "做后门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_015",
+      "priority": 37,
+      "match_type": "literal_contains",
+      "pattern": "坐后门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_016",
+      "priority": 38,
+      "match_type": "literal_contains",
+      "pattern": "左后门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_017",
+      "priority": 39,
+      "match_type": "literal_contains",
+      "pattern": "座后门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_018",
+      "priority": 40,
+      "match_type": "literal_contains",
+      "pattern": "所后门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_019",
+      "priority": 41,
+      "match_type": "literal_contains",
+      "pattern": "昨后门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_020",
+      "priority": 42,
+      "match_type": "literal_contains",
+      "pattern": "走后门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_LEFT_REAR_021",
+      "priority": 43,
+      "match_type": "literal_contains",
+      "pattern": "锁后门",
+      "replacement": "左后门",
+      "action": "",
+      "object": "LR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 4,
+        "close": 5
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_001",
+      "priority": 44,
+      "match_type": "literal_contains",
+      "pattern": "副驾这边的前门",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_002",
+      "priority": 45,
+      "match_type": "literal_contains",
+      "pattern": "右边前排车门",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_003",
+      "priority": 46,
+      "match_type": "literal_contains",
+      "pattern": "右边前盘车门",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_004",
+      "priority": 47,
+      "match_type": "literal_contains",
+      "pattern": "前排右侧门",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_005",
+      "priority": 48,
+      "match_type": "literal_contains",
+      "pattern": "副驾驶前门",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_006",
+      "priority": 49,
+      "match_type": "literal_contains",
+      "pattern": "副驾驶车门",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_007",
+      "priority": 50,
+      "match_type": "literal_contains",
+      "pattern": "右前侧车门",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_008",
+      "priority": 51,
+      "match_type": "literal_contains",
+      "pattern": "优前门儿",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_009",
+      "priority": 52,
+      "match_type": "literal_contains",
+      "pattern": "副驾前门",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_010",
+      "priority": 53,
+      "match_type": "literal_contains",
+      "pattern": "又前门儿",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_011",
+      "priority": 54,
+      "match_type": "literal_contains",
+      "pattern": "有前门儿",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_012",
+      "priority": 55,
+      "match_type": "literal_contains",
+      "pattern": "优前门",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_013",
+      "priority": 56,
+      "match_type": "literal_contains",
+      "pattern": "又前门",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_014",
+      "priority": 57,
+      "match_type": "literal_contains",
+      "pattern": "右前门",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_015",
+      "priority": 58,
+      "match_type": "literal_contains",
+      "pattern": "右钱门",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_016",
+      "priority": 59,
+      "match_type": "literal_contains",
+      "pattern": "有前门",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_017",
+      "priority": 60,
+      "match_type": "literal_contains",
+      "pattern": "有钱门",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_018",
+      "priority": 61,
+      "match_type": "literal_contains",
+      "pattern": "油前门",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_FRONT_019",
+      "priority": 62,
+      "match_type": "literal_contains",
+      "pattern": "油钱门",
+      "replacement": "右前门",
+      "action": "",
+      "object": "RF",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 2,
+        "close": 3
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_001",
+      "priority": 63,
+      "match_type": "literal_contains",
+      "pattern": "后排右边的车门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_002",
+      "priority": 64,
+      "match_type": "literal_contains",
+      "pattern": "右侧后门车门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_003",
+      "priority": 65,
+      "match_type": "literal_contains",
+      "pattern": "右后侧门车门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_004",
+      "priority": 66,
+      "match_type": "literal_contains",
+      "pattern": "后座右边的门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_005",
+      "priority": 67,
+      "match_type": "literal_contains",
+      "pattern": "后排右侧车门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_006",
+      "priority": 68,
+      "match_type": "literal_contains",
+      "pattern": "后排右边车门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_007",
+      "priority": 69,
+      "match_type": "literal_contains",
+      "pattern": "右后侧车门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_008",
+      "priority": 70,
+      "match_type": "literal_contains",
+      "pattern": "右后排车门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_009",
+      "priority": 71,
+      "match_type": "literal_contains",
+      "pattern": "后排右侧门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_010",
+      "priority": 72,
+      "match_type": "literal_contains",
+      "pattern": "优后门儿",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_011",
+      "priority": 73,
+      "match_type": "literal_contains",
+      "pattern": "又后门儿",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_012",
+      "priority": 74,
+      "match_type": "literal_contains",
+      "pattern": "右侧后门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_013",
+      "priority": 75,
+      "match_type": "literal_contains",
+      "pattern": "右后侧门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_014",
+      "priority": 76,
+      "match_type": "literal_contains",
+      "pattern": "右后排门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_015",
+      "priority": 77,
+      "match_type": "literal_contains",
+      "pattern": "油后门儿",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_016",
+      "priority": 78,
+      "match_type": "literal_contains",
+      "pattern": "优后门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_017",
+      "priority": 79,
+      "match_type": "literal_contains",
+      "pattern": "佑后门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_018",
+      "priority": 80,
+      "match_type": "literal_contains",
+      "pattern": "又后门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_019",
+      "priority": 81,
+      "match_type": "literal_contains",
+      "pattern": "右厚门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_020",
+      "priority": 82,
+      "match_type": "literal_contains",
+      "pattern": "右后门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_021",
+      "priority": 83,
+      "match_type": "literal_contains",
+      "pattern": "有厚门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_022",
+      "priority": 84,
+      "match_type": "literal_contains",
+      "pattern": "有后门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_RIGHT_REAR_023",
+      "priority": 85,
+      "match_type": "literal_contains",
+      "pattern": "油后门",
+      "replacement": "右后门",
+      "action": "",
+      "object": "RR",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 6,
+        "close": 7
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_001",
+      "priority": 86,
+      "match_type": "literal_contains",
+      "pattern": "车辆后面的厢门",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_002",
+      "priority": 87,
+      "match_type": "literal_contains",
+      "pattern": "车辆后面的箱门",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_003",
+      "priority": 88,
+      "match_type": "literal_contains",
+      "pattern": "车后面的厢门",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_004",
+      "priority": 89,
+      "match_type": "literal_contains",
+      "pattern": "车后面的尾门",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_005",
+      "priority": 90,
+      "match_type": "literal_contains",
+      "pattern": "车后面的箱门",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_006",
+      "priority": 91,
+      "match_type": "literal_contains",
+      "pattern": "车尾后备箱",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_007",
+      "priority": 92,
+      "match_type": "literal_contains",
+      "pattern": "车辆后备箱",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_008",
+      "priority": 93,
+      "match_type": "literal_contains",
+      "pattern": "后备箱盖",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_009",
+      "priority": 94,
+      "match_type": "literal_contains",
+      "pattern": "车尾尾门",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_010",
+      "priority": 95,
+      "match_type": "literal_contains",
+      "pattern": "会备箱",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_011",
+      "priority": 96,
+      "match_type": "literal_contains",
+      "pattern": "侯备箱",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_012",
+      "priority": 97,
+      "match_type": "literal_contains",
+      "pattern": "候备箱",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_013",
+      "priority": 98,
+      "match_type": "literal_contains",
+      "pattern": "后北箱",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_014",
+      "priority": 99,
+      "match_type": "literal_contains",
+      "pattern": "后备厢",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_015",
+      "priority": 100,
+      "match_type": "literal_contains",
+      "pattern": "后备相",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_016",
+      "priority": 101,
+      "match_type": "literal_contains",
+      "pattern": "后备箱",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_017",
+      "priority": 102,
+      "match_type": "literal_contains",
+      "pattern": "后背厢",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_018",
+      "priority": 103,
+      "match_type": "literal_contains",
+      "pattern": "后背相",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_019",
+      "priority": 104,
+      "match_type": "literal_contains",
+      "pattern": "后背箱",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_020",
+      "priority": 105,
+      "match_type": "literal_contains",
+      "pattern": "后背香",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_021",
+      "priority": 106,
+      "match_type": "literal_contains",
+      "pattern": "后被箱",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_022",
+      "priority": 107,
+      "match_type": "literal_contains",
+      "pattern": "护备箱",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_023",
+      "priority": 108,
+      "match_type": "literal_contains",
+      "pattern": "行李箱",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_024",
+      "priority": 109,
+      "match_type": "literal_contains",
+      "pattern": "厢门",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_025",
+      "priority": 110,
+      "match_type": "literal_contains",
+      "pattern": "尾箱",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_026",
+      "priority": 111,
+      "match_type": "literal_contains",
+      "pattern": "尾门",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    },
+    {
+      "rule_id": "OBJ_TRUNK_027",
+      "priority": 112,
+      "match_type": "literal_contains",
+      "pattern": "箱门",
+      "replacement": "后备箱",
+      "action": "",
+      "object": "TRUNK",
+      "rule_label_id": "",
+      "reject_reason": "",
+      "label_by_action": {
+        "open": 8,
+        "close": 9
+      }
+    }
+  ],
+  "action_rules": [
+    {
+      "rule_id": "ACT_CLOSE_001",
+      "priority": 1,
+      "match_type": "literal_contains",
+      "pattern": "关一下",
+      "replacement": "关闭",
+      "action": "close",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_CLOSE_002",
+      "priority": 2,
+      "match_type": "literal_contains",
+      "pattern": "关一响",
+      "replacement": "关闭",
+      "action": "close",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_CLOSE_003",
+      "priority": 3,
+      "match_type": "literal_contains",
+      "pattern": "观一下",
+      "replacement": "关闭",
+      "action": "close",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_CLOSE_004",
+      "priority": 4,
+      "match_type": "literal_contains",
+      "pattern": "关上",
+      "replacement": "关闭",
+      "action": "close",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_CLOSE_005",
+      "priority": 5,
+      "match_type": "literal_contains",
+      "pattern": "关好",
+      "replacement": "关闭",
+      "action": "close",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_CLOSE_006",
+      "priority": 6,
+      "match_type": "literal_contains",
+      "pattern": "关比",
+      "replacement": "关闭",
+      "action": "close",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_CLOSE_007",
+      "priority": 7,
+      "match_type": "literal_contains",
+      "pattern": "关毕",
+      "replacement": "关闭",
+      "action": "close",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_CLOSE_008",
+      "priority": 8,
+      "match_type": "literal_contains",
+      "pattern": "关闭",
+      "replacement": "关闭",
+      "action": "close",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_CLOSE_009",
+      "priority": 9,
+      "match_type": "literal_contains",
+      "pattern": "合上",
+      "replacement": "关闭",
+      "action": "close",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_CLOSE_010",
+      "priority": 10,
+      "match_type": "literal_contains",
+      "pattern": "和上",
+      "replacement": "关闭",
+      "action": "close",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_CLOSE_011",
+      "priority": 11,
+      "match_type": "literal_contains",
+      "pattern": "喝上",
+      "replacement": "关闭",
+      "action": "close",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_CLOSE_012",
+      "priority": 12,
+      "match_type": "literal_contains",
+      "pattern": "官上",
+      "replacement": "关闭",
+      "action": "close",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_CLOSE_013",
+      "priority": 13,
+      "match_type": "literal_contains",
+      "pattern": "管上",
+      "replacement": "关闭",
+      "action": "close",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_CLOSE_014",
+      "priority": 14,
+      "match_type": "literal_contains",
+      "pattern": "管闭",
+      "replacement": "关闭",
+      "action": "close",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_CLOSE_015",
+      "priority": 15,
+      "match_type": "literal_contains",
+      "pattern": "观上",
+      "replacement": "关闭",
+      "action": "close",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_CLOSE_016",
+      "priority": 16,
+      "match_type": "literal_contains",
+      "pattern": "关",
+      "replacement": "关闭",
+      "action": "close",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_CLOSE_017",
+      "priority": 17,
+      "match_type": "literal_contains",
+      "pattern": "观",
+      "replacement": "关闭",
+      "action": "close",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_OPEN_001",
+      "priority": 18,
+      "match_type": "literal_contains",
+      "pattern": "开一下",
+      "replacement": "打开",
+      "action": "open",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_OPEN_002",
+      "priority": 19,
+      "match_type": "literal_contains",
+      "pattern": "揩一下",
+      "replacement": "打开",
+      "action": "open",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_OPEN_003",
+      "priority": 20,
+      "match_type": "literal_contains",
+      "pattern": "凯启",
+      "replacement": "打开",
+      "action": "open",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_OPEN_004",
+      "priority": 21,
+      "match_type": "literal_contains",
+      "pattern": "大开",
+      "replacement": "打开",
+      "action": "open",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_OPEN_005",
+      "priority": 22,
+      "match_type": "literal_contains",
+      "pattern": "开启",
+      "replacement": "打开",
+      "action": "open",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_OPEN_006",
+      "priority": 23,
+      "match_type": "literal_contains",
+      "pattern": "开开",
+      "replacement": "打开",
+      "action": "open",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_OPEN_007",
+      "priority": 24,
+      "match_type": "literal_contains",
+      "pattern": "弹开",
+      "replacement": "打开",
+      "action": "open",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_OPEN_008",
+      "priority": 25,
+      "match_type": "literal_contains",
+      "pattern": "打卡",
+      "replacement": "打开",
+      "action": "open",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_OPEN_009",
+      "priority": 26,
+      "match_type": "literal_contains",
+      "pattern": "打开",
+      "replacement": "打开",
+      "action": "open",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    },
+    {
+      "rule_id": "ACT_OPEN_010",
+      "priority": 27,
+      "match_type": "literal_contains",
+      "pattern": "开",
+      "replacement": "打开",
+      "action": "open",
+      "object": "__action__",
+      "rule_label_id": "",
+      "reject_reason": ""
+    }
+  ],
+  "strict_reject_aliases": [
+    "厢门",
+    "尾门",
+    "箱门",
+    "车后面的厢门",
+    "车后面的尾门",
+    "车后面的箱门",
+    "车尾尾门",
+    "车辆后面的厢门",
+    "车辆后面的箱门"
+  ],
+  "selected_policy": "explicit_command",
+  "collision_reject_texts": []
+}

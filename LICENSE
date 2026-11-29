@@ -1,0 +1,13 @@
+Copyright (c) 2026 Shaosong Guo, Xin Ma
+
+The data, annotations, labels, per-sample predictions, normalization rules,
+documentation, and audio recordings (Audio603 and Validation160) released in
+this repository are licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+
+The full license terms are available at:
+https://creativecommons.org/licenses/by-nc/4.0/legalcode.en
+
+Please cite the accompanying manuscript when using these materials:
+Guo, S.; Ma, X. Action-Level Error Propagation and Decision Redundancy in an
+On-Device ASR-NLU System for In-Vehicle Voice Control.
