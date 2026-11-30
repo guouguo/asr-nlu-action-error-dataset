@@ -10,6 +10,7 @@ This repository accompanies the manuscript **Action-Level Error Propagation and 
 | Validation160, 160 validation utterances from two speakers | [WAV files](data/audio/validation160/), [reference transcripts and intents](data/splits/validation160.csv), and [cross-platform consistency summary](deployment/validation160_consistency_summary.json) |
 | Text1351, 1,351 within-ontology text items | [Inputs and reference intents](data/labels/text1351.csv) and [BERT, Rule, and agreement predictions](evaluation/text1351_predictions.csv) |
 | Stress500, 500 template-generated stress items | [Inputs, reference intents, and generation fields](data/labels/stress500.csv) and [frozen predictions](evaluation/stress500_results.csv) |
+| Stress-R, 270 character-perturbation control items | [Original and edited text, reference intents, edit records, two annotator labels, and saved predictions](data/labels/stress_r_inventory.csv). The set contains 51 edited items and 219 unchanged items. |
 | Normalization rules and coverage | [Frozen configuration](config/normalization_text_only_v1_rules.json) and [per-rule statistics](config/rule_level_statistics.csv) |
 | RK3588S full-chain replay | [Consistency and runtime summary](deployment/formal603_replay_summary.json) |
 

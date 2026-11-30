@@ -1,6 +1,6 @@
 # Data Release Statement
 
-This repository provides 603 test and 160 validation WAV utterances, corresponding reference transcripts and intent labels, the Text1351 and Stress500 evaluation sets, saved per-sample predictions, the frozen normalization rules and coverage statistics, and deployment summaries.
+This repository provides 603 test and 160 validation WAV utterances, corresponding reference transcripts and intent labels, the Text1351 and Stress500 evaluation sets, the 270-sample Stress-R control set, saved per-sample predictions, the frozen normalization rules and coverage statistics, and deployment summaries.
 
 Written participant authorization covers public release, sharing and download of the released Audio603 and Validation160 recordings. The released speaker IDs and filenames are pseudonymous. The research group retains consent forms, identity records, identity mappings and institutional correspondence.
 
